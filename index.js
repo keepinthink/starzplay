@@ -4,7 +4,7 @@ const app = express();
 
 app.get("/:stream(*)", (req, res) => {
   const stream = req.params.stream;
-  const url = `https://ev-hw-fast-mpd.starzplayarabia.com/v1/dash/${stream}`;
+  const url = `https://todtv-live-spo-prod.akamaized.net/Content/Channel/${stream}`;
 
   const headers = {
     "User-Agent": "Mozilla/5.0 (Linux; Android 10; Pixel 6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.61 Mobile Safari/537.36",
